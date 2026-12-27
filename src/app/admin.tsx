@@ -8,7 +8,7 @@ import {
   View,
 } from "react-native";
 
-const BASE_URL = "http://localhost:8000";
+const BASE_URL = "https://onrender.com";
 
 export default function AdminScreen() {
   // Login State
