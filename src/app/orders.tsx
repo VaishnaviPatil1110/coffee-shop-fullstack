@@ -36,7 +36,6 @@ export default function OrdersScreen() {
       .catch(() => setLoading(false));
   };
 
-  // Real-time auto-polling every 5 seconds
   useEffect(() => {
     loadOrders();
     const interval = setInterval(loadOrders, 5000);
@@ -56,7 +55,6 @@ export default function OrdersScreen() {
           <Text style={styles.liveBadge}>● LIVE (5s)</Text>
         </View>
 
-        {/* Loyalty Points Summary Card */}
         <View style={styles.pointsCard}>
           <Text style={styles.pointsTitle}>🌟 Total Coffee Loyalty Points</Text>
           <Text style={styles.pointsValue}>{totalPoints} Pts</Text>

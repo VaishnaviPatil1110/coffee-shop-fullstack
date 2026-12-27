@@ -11,13 +11,11 @@ import {
 const BASE_URL = "https://onrender.com";
 
 export default function AdminScreen() {
-  // Login State
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [username, setUsername] = useState("admin");
   const [password, setPassword] = useState("");
   const [loginError, setLoginError] = useState("");
 
-  // Dashboard & Menu States
   const [analytics, setAnalytics] = useState({
     total_orders: 0,
     total_revenue: 0,
@@ -151,7 +149,6 @@ export default function AdminScreen() {
           </View>
         )}
 
-        {/* Revenue & Orders Analytics */}
         <View style={styles.statsRow}>
           <View style={styles.statCard}>
             <Text style={styles.statLabel}>TOTAL REVENUE</Text>
@@ -163,7 +160,6 @@ export default function AdminScreen() {
           </View>
         </View>
 
-        {/* Live Order Queue */}
         <Text style={styles.sectionTitle}>Live Orders Queue</Text>
         {orders.map((ord) => (
           <View key={ord.id} style={styles.itemCard}>
@@ -190,7 +186,6 @@ export default function AdminScreen() {
           </View>
         ))}
 
-        {/* Add New Coffee Form */}
         <Text style={styles.sectionTitle}>Add New Menu Item</Text>
         <View style={styles.formCard}>
           <TextInput
@@ -238,7 +233,6 @@ export default function AdminScreen() {
           </Pressable>
         </View>
 
-        {/* Manage Menu Items */}
         <Text style={styles.sectionTitle}>
           Manage Existing Menu ({menuItems.length})
         </Text>
