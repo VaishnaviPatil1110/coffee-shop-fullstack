@@ -8,7 +8,7 @@ import {
   View,
 } from "react-native";
 
-const BASE_URL = "https://onrender.com";
+const BASE_URL = "https://coffee-shop-fullstack" + ".onrender.com";
 
 export default function AdminScreen() {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
